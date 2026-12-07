@@ -1,0 +1,3 @@
+svg2fcm @ https://codeload.github.com/Guernik/svg2fcm/zip/c6b7a955f61dc62229c7e0530c43b50b137e4379
+shapely>=2,<3
+cssselect2>=0.7,<1
